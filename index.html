@@ -10,19 +10,19 @@
         body {
             font-family: Arial, sans-serif;
             margin: 0;
-            background-color: #f4f4f4;
+            background: #f4f4f4;
             color: #333;
         }
 
         header {
-            background-color: navy;
+            background: navy;
             color: white;
             text-align: center;
-            padding: 30px;
+            padding: 40px 20px;
         }
 
         nav {
-            background-color: #222;
+            background: #222;
             padding: 15px;
             text-align: center;
         }
@@ -30,68 +30,116 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin: 15px;
+            margin: 12px;
         }
 
         section {
             padding: 30px;
             margin: 20px;
-            background-color: white;
+            background: white;
             border-radius: 8px;
         }
 
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 15px;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            color: navy;
+        }
+
         footer {
-            background-color: navy;
+            background: navy;
             color: white;
             text-align: center;
-            padding: 15px;
+            padding: 20px;
         }
     </style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Legend Import Hub</h1>
-        <p>Quality Products. Reliable Shipping. Customer Satisfaction.</p>
-    </header>
+<header>
+    <h1>Legend Import Hub</h1>
+    <p>Quality Products. Reliable Shipping. Customer Satisfaction.</p>
+</header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#products">Products</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-    <section id="home">
-        <h2>Welcome to Legend Import Hub</h2>
-        <p>Your trusted partner for quality products and reliable import services.</p>
-    </section>
+<section id="home">
+    <h2>Welcome to Legend Import Hub</h2>
+    <p>Your trusted partner for quality products and reliable import services.</p>
+</section>
 
-    <section id="about">
-        <h2>About Us</h2>
-        <p>Legend Import Hub connects customers to quality products from international markets. We are committed to reliability, affordability and excellent customer service.</p>
-    </section>
+<section id="about">
+    <h2>About Us</h2>
+    <p>Legend Import Hub connects customers to quality products from international markets. We are committed to reliability, affordability and excellent customer service.</p>
+</section>
 
-    <section id="products">
-        <h2>Our Products</h2>
-        <ul>
-            <li>Footwear</li>
-            <li>Fashion Accessories</li>
-            <li>Electronics</li>
-            <li>Household Items</li>
-        </ul>
-    </section>
+<section id="products">
+    <h2>Explore Our Products</h2>
+    <p>Discover some of the product categories we offer.</p>
 
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <p>Email: legendimporthub@gmail.com</p>
-        <p>WhatsApp: Contact us for enquiries and orders.</p>
-    </section>
+    <div class="products">
 
-    <footer>
-        <p>&copy; 2026 Legend Import Hub. All rights reserved.</p>
-    </footer>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Stylish footwear">
+            <h3>Footwear</h3>
+            <p>Quality shoes and sneakers.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80" alt="Fashion handbag">
+            <h3>Fashion Accessories</h3>
+            <p>Bags and stylish accessories.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80" alt="Modern electronics">
+            <h3>Electronics</h3>
+            <p>Modern electronic products.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Beautiful home interior">
+            <h3>Household Items</h3>
+            <p>Useful products for your home.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: legendimporthub@gmail.com</p>
+    <p>WhatsApp: Contact us for enquiries and orders.</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Legend Import Hub. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
