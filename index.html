@@ -2,143 +2,355 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Legend Import Hub</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f4f4;
-            color: #333;
-        }
+<title>Legend Import Hub | Quality Without Borders</title>
 
-        header {
-            background: navy;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        nav {
-            background: #222;
-            padding: 15px;
-            text-align: center;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fa;
+    color: #222;
+    line-height: 1.6;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 12px;
-        }
+header {
+    background: #071b3a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
 
-        section {
-            padding: 30px;
-            margin: 20px;
-            background: white;
-            border-radius: 8px;
-        }
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e6b84a;
+}
 
-        .products {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
 
-        .product-card {
-            background: #fff;
-            border: 1px solid #ddd;
-            border-radius: 10px;
-            overflow: hidden;
-            text-align: center;
-            padding-bottom: 15px;
-        }
+nav a:hover {
+    color: #e6b84a;
+}
 
-        .product-card img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
+.hero {
+    min-height: 430px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+    linear-gradient(rgba(4,20,45,.75), rgba(4,20,45,.75)),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=85")
+    center/cover;
+}
 
-        .product-card h3 {
-            color: navy;
-        }
+.hero-content {
+    max-width: 650px;
+}
 
-        footer {
-            background: navy;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.gold {
+    color: #e6b84a;
+}
+
+.btn {
+    display: inline-block;
+    background: #e6b84a;
+    color: #071b3a;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: #071b3a;
+    font-size: 30px;
+}
+
+.section-title p {
+    color: #666;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,.08);
+    transition: transform .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card div {
+    padding: 20px;
+}
+
+.product-card h3 {
+    color: #071b3a;
+    margin-bottom: 8px;
+}
+
+.why-us {
+    background: #071b3a;
+    color: white;
+    text-align: center;
+}
+
+.why-us h2 {
+    color: #e6b84a;
+    margin-bottom: 20px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature {
+    padding: 20px;
+    border: 1px solid #53627a;
+    border-radius: 8px;
+}
+
+.feature h3 {
+    color: #e6b84a;
+    margin-bottom: 10px;
+}
+
+.contact {
+    text-align: center;
+    background: white;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #041126;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer span {
+    color: #e6b84a;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    section {
+        padding: 50px 7%;
+    }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <h1>Legend Import Hub</h1>
-    <p>Quality Products. Reliable Shipping. Customer Satisfaction.</p>
+    <div class="logo">LEGEND IMPORT HUB</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About Us</a>
-    <a href="#products">Products</a>
-    <a href="#contact">Contact</a>
-</nav>
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Quality Without <span class="gold">Borders.</span></h1>
 
-<section id="home">
-    <h2>Welcome to Legend Import Hub</h2>
-    <p>Your trusted partner for quality products and reliable import services.</p>
-</section>
+        <p>
+            Connecting you to quality products from international markets.
+            Reliable sourcing, convenient shipping and customer satisfaction.
+        </p>
 
-<section id="about">
-    <h2>About Us</h2>
-    <p>Legend Import Hub connects customers to quality products from international markets. We are committed to reliability, affordability and excellent customer service.</p>
+        <a href="#products" class="btn">Explore Our Products</a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <div class="section-title">
+        <h2>Welcome to Legend Import Hub</h2>
+        <p>Your trusted international sourcing partner.</p>
+    </div>
+
+    <p>
+        At Legend Import Hub, we believe everyone deserves access to
+        quality products at competitive prices. We connect customers
+        with products from international markets and make the buying
+        and shipping process easier and more convenient.
+    </p>
 </section>
 
 <section id="products">
-    <h2>Explore Our Products</h2>
-    <p>Discover some of the product categories we offer.</p>
+    <div class="section-title">
+        <h2>Explore Our Products</h2>
+        <p>Discover our range of product categories.</p>
+    </div>
 
     <div class="products">
 
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Stylish footwear">
-            <h3>Footwear</h3>
-            <p>Quality shoes and sneakers.</p>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85" alt="Trendy sneakers">
+            <div>
+                <h3>Footwear</h3>
+                <p>Stylish footwear for everyday comfort.</p>
+            </div>
         </div>
 
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80" alt="Fashion handbag">
-            <h3>Fashion Accessories</h3>
-            <p>Bags and stylish accessories.</p>
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85" alt="Fashion handbag">
+            <div>
+                <h3>Fashion</h3>
+                <p>Fashion accessories and lifestyle products.</p>
+            </div>
         </div>
 
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80" alt="Modern electronics">
-            <h3>Electronics</h3>
-            <p>Modern electronic products.</p>
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=85" alt="Electronic devices">
+            <div>
+                <h3>Electronics</h3>
+                <p>Modern technology and electronic accessories.</p>
+            </div>
         </div>
 
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Beautiful home interior">
-            <h3>Household Items</h3>
-            <p>Useful products for your home.</p>
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Modern home interior">
+            <div>
+                <h3>Home & Living</h3>
+                <p>Practical and beautiful household products.</p>
+            </div>
         </div>
 
     </div>
 </section>
 
-<section id="contact">
-    <h2>Contact Us</h2>
-    <p>Email: legendimporthub@gmail.com</p>
-    <p>WhatsApp: Contact us for enquiries and orders.</p>
+<section class="why-us">
+    <h2>Why Choose Legend Import Hub?</h2>
+    <p>We make international shopping easier.</p>
+
+    <div class="features">
+        <div class="feature">
+            <h3>Quality</h3>
+            <p>We focus on quality products.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Reliability</h3>
+            <p>We value trust and dependable service.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Convenience</h3>
+            <p>We simplify international sourcing.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Customer First</h3>
+            <p>Your satisfaction matters to us.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-title">
+        <h2>Get In Touch</h2>
+        <p>Ready to make an enquiry? Contact us.</p>
+    </div>
+
+    <p><strong>Business:</strong> Legend Import Hub</p>
+    <p><strong>Location:</strong> Ghana</p>
+    <p><strong>WhatsApp:</strong> Contact us for orders and enquiries.</p>
 </section>
 
 <footer>
-    <p>&copy; 2026 Legend Import Hub. All rights reserved.</p>
+    <p>&copy; 2026 <span>Legend Import Hub</span>. All Rights Reserved.</p>
+    <p>RYTHM - Raise Yourself To Help Mankind.</p>
 </footer>
 
 </body>
